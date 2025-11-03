@@ -24,6 +24,7 @@ junit = "4.13.2"
 appcompat = "1.7.1"
 navigationCompose = "2.9.5"
 foundationLayout = "1.9.4"
+turbine = "1.2.1"
 
 
 [libraries]
@@ -60,6 +61,7 @@ mockito-kotlin = { group = "org.mockito.kotlin", name = "mockito-kotlin", versio
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
 androidx-compose-foundation-layout = { group = "androidx.compose.foundation", name = "foundation-layout", version.ref = "foundationLayout" }
+turbine = { module = "app.cash.turbine:turbine", version.ref = "turbine" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

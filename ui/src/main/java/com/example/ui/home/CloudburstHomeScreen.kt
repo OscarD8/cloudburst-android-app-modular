@@ -63,10 +63,13 @@ fun CloudburstHomeScreen(
 ) {
     val homeTitle = stringResource(R.string.home)
 
-    LaunchedEffect(Unit) {
+    LaunchedEffect(Unit) { // runs again when back on home
         setTopBarTitle(homeTitle)
-        viewModel.eventFlow.collect { randomId ->
-            onExploreClicked(randomId)
+        viewModel.eventFlow.collect { randomId -> // A collector is any code that's actively listening to the flow via .collect().
+            // as replay is 0 here nothing can be received, only new clicks (so wouldn't immediately navigate away)
+            onExploreClicked(randomId) // added 2 second delay so what happens to events emitted during this time?
+
+            // buffer saves events on .statIn - declared to be 1 event it will buffer and to replace that with any new events
         }
     }
 

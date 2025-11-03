@@ -85,6 +85,10 @@ dependencies {
     testRuntimeOnly(libs.junit.jupiter.engine)
     testRuntimeOnly(libs.junit.platform.launcher)
 
+    testImplementation(kotlin("test"))
+    testImplementation(libs.turbine)
+
+
     // Mockito for mocking
     testImplementation(libs.mockito.core)
     testImplementation(libs.mockito.kotlin)

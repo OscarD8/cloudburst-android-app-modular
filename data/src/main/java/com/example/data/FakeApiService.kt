@@ -543,6 +543,7 @@ internal object FakeApiService {
      * @return A random location ID.
      */
     fun getRandomId(): Long {
+        Thread.sleep(2000) // simulating
         return _allLocations.value.map { it.id }.random()
     }
 }
